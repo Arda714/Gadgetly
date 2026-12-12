@@ -1,0 +1,111 @@
+[
+  {
+    "id": 1,
+    "name": "AirPods Pro",
+    "subtitle": "Adaptive Audio",
+    "price": 249.0,
+    "image": "assets/images/airpods.png",
+    "description": "Aktif gürültü engelleme ve uzamsal ses özelliğine sahip kablosuz kulaklık.",
+    "specs": { "Pil": "6 saat", "Ses": "Spatial", "Renk": "Beyaz" }
+  },
+  {
+    "id": 2,
+    "name": "AirPods Max",
+    "subtitle": "Sound focused",
+    "price": 549.0,
+    "image": "assets/images/airpods_max.png",
+    "description": "Yüksek kaliteli ses sunan kulak üstü kablosuz kulaklık.",
+    "specs": { "Pil": "20 saat", "Ses": "Spatial", "Renk": "5 renk" }
+  },
+  {
+    "id": 3,
+    "name": "HomePod",
+    "subtitle": "Profound sound",
+    "price": 299.0,
+    "image": "assets/images/homepod.png",
+    "description": "Odayı dolduran derin ve zengin ses sunan akıllı hoparlör.",
+    "specs": { "Boyut": "6.6 inç", "Ses": "Spatial", "Renk": "2 renk" }
+  },
+  {
+    "id": 4,
+    "name": "HomePod Mini",
+    "subtitle": "Color pop",
+    "price": 99.0,
+    "image": "assets/images/homepod_mini.png",
+    "description": "Küçük boyutlu ama güçlü sese sahip akıllı hoparlör.",
+    "specs": { "Boyut": "3.3 inç", "Ses": "360 derece", "Renk": "5 renk" }
+  },
+  {
+    "id": 5,
+    "name": "iPad Air",
+    "subtitle": "Light. Bright. Full of might.",
+    "price": 599.0,
+    "image": "assets/images/ipad_air.png",
+    "description": "İnce, hafif ve güçlü tablet.",
+    "specs": { "Ekran": "10.9 inç", "Depolama": "64 GB", "Renk": "5 renk" }
+  },
+  {
+    "id": 6,
+    "name": "MacBook Pro 14\"",
+    "subtitle": "Pro is the new max",
+    "price": 1599.0,
+    "image": "assets/images/macbook_pro.png",
+    "description": "Profesyonel işler için güçlü ve taşınabilir dizüstü bilgisayar.",
+    "specs": { "Ekran": "14 inç", "Depolama": "512 GB", "Renk": "2 renk" }
+  },
+  {
+    "id": 7,
+    "name": "iPhone 15 Pro",
+    "subtitle": "Titanium. So strong. So light.",
+    "price": 999.0,
+    "image": "assets/images/iphone_15_pro.png",
+    "description": "Titanyum gövdeli, güçlü işlemcili ve gelişmiş kameralı akıllı telefon.",
+    "specs": { "Ekran": "6.1 inç", "Depolama": "128 GB", "Renk": "4 renk" }
+  },
+  {
+    "id": 8,
+    "name": "Apple Watch Series 9",
+    "subtitle": "Smarter. Brighter. Mightier.",
+    "price": 399.0,
+    "image": "assets/images/apple_watch.png",
+    "description": "Sağlık ve spor takibi yapan, parlak ekranlı akıllı saat.",
+    "specs": { "Ekran": "45 mm", "Pil": "18 saat", "Renk": "5 renk" }
+  },
+  {
+    "id": 9,
+    "name": "iPad Pro",
+    "subtitle": "Supercharged by M2",
+    "price": 799.0,
+    "image": "assets/images/ipad_pro.png",
+    "description": "Yüksek performanslı çip ve geniş ekranıyla profesyonel tablet.",
+    "specs": { "Ekran": "11 inç", "Depolama": "128 GB", "Renk": "2 renk" }
+  },
+    {
+    "id": 10,
+    "name": "MagSafe Battery Pack",
+    "subtitle": "Power on the go",
+    "price": 99.0,
+    "image": "assets/images/magsafe_battery.png",
+    "description": "iPhone'a manyetik olarak tutunan, kablosuz şarj eden taşınabilir batarya.",
+    "specs": { "Kapasite": "1460 mAh", "Bağlantı": "MagSafe", "Renk": "Beyaz" }
+  },
+  {
+    "id": 11,
+    "name": "Amazon Echo Plus",
+    "subtitle": "Smart home hub",
+    "price": 149.0,
+    "image": "assets/images/echo_plus.png",
+    "description": "Sesli asistanlı, akıllı ev cihazlarını yöneten hoparlör.",
+    "specs": { "Asistan": "Alexa", "Bağlantı": "Wi-Fi", "Renk": "Siyah" }
+  },
+  {
+    "id": 12,
+    "name": "AirPower Wireless Charger",
+    "subtitle": "Charge them all",
+    "price": 129.0,
+    "image": "assets/images/airpower.png",
+    "description": "Birden fazla cihazı aynı anda kablosuz şarj eden şarj pedi.",
+    "specs": { "Cihaz": "3 cihaza kadar", "Şarj": "Kablosuz", "Renk": "Beyaz" }
+  }
+]
+ 
